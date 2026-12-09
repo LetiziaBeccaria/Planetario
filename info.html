@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Informazioni e prenotazioni per il Planetario.">
+  <title>Info e prenotazioni — Planetario</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Planetario, torna alla home">
+      <img src="logoPlanetario.png" alt="" class="brand-logo">
+      <span class="brand-text">
+        <span class="brand-name">PLANETARIO</span>
+        <span class="brand-tagline">ACCENDIAMO LE STELLE</span>
+      </span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-navigation"
+    >
+      <span class="visually-hidden">Apri o chiudi il menu</span>
+      <span class="menu-icon" aria-hidden="true"></span>
+    </button>
+
+    <nav class="site-navigation" id="site-navigation" aria-label="Navigazione principale">
+      <a href="info.html" aria-current="page">Info e prenotazioni</a>
+      <a href="index.html#rassegna">Rassegna stampa</a>
+      <a href="index.html#di-piu">Di più</a>
+      <a href="index.html#galleria">Galleria</a>
+    </nav>
+  </header>
+
+  <main class="info-page">
+    <h1>Info e prenotazioni</h1>
+
+    <blockquote class="booking-note">
+      L’ingresso avviene <strong>esclusivamente su prenotazione.</strong><br>
+      Non esiste biglietto a pagamento per l’entrata, ma se vuoi ti chiediamo
+      una minima donazione utilizzabile per la gestione della struttura. Grazie.
+    </blockquote>
+
+    <div class="info-columns">
+      <section class="info-card" aria-labelledby="planetario-title">
+        <h2 id="planetario-title">Planetario</h2>
+        <p class="small-print">Ex Scuola elementare Macrino, Via San Pio X, 11 (CN)</p>
+
+        <p>
+          All’interno del Planetario è possibile, su prenotazione, svolgere
+          delle visite che prevedono, oltre alla visione delle
+          <strong>spettacolo sotto la cupola</strong>, anche altre attività
+          riguardanti il Sistema solare, le stelle, galassie e costellazioni
+          e la presentazione di brevi filmati didattici.
+        </p>
+
+        <p>Prenota qui la tua visita:</p>
+
+        <div class="button-row">
+          <a class="pill-button" href="scuole.html">Scuole</a>
+          <a class="pill-button" href="cittadinanza.html">Cittadinanza</a>
+        </div>
+      </section>
+
+      <section class="info-card" aria-labelledby="osservatorio-title">
+        <h2 id="osservatorio-title">Osservatorio</h2>
+        <p class="small-print">
+          Liceo Statale “S. PELLICO - G. PEANO”<br>
+          Via Mazzini 30, Cuneo
+        </p>
+
+        <p>
+          Visita della specola astronomica e
+          <strong>prenotazione attività mattutine</strong>
+          (sempre il mercoledì h.10,30/12,30) esclusivamente per le visite
+          didattiche riservate alle scuole con possibili deroghe del giorno
+          solo per problematiche particolari. Consulta il nostro calendario
+          e prenota la tua visita!
+        </p>
+
+        <div class="button-row">
+          <a class="pill-button" href="osservatorio.html">Calendario</a>
+        </div>
+      </section>
+    </div>
+
+    <section class="later-content" id="prenotazioni" aria-label="Prenotazioni">
+      <p>Le informazioni e i collegamenti per prenotare verranno aggiunti in seguito.</p>
+    </section>
+
+    <section class="later-content" id="calendario" aria-label="Calendario">
+      <p>Il calendario verrà aggiunto in seguito.</p>
+    </section>
+  </main>
+</body>
+</html>

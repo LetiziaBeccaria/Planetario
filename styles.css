@@ -1,0 +1,624 @@
+:root {
+  --navy: #101d37;
+  --navy-light: #172a4b;
+  --blue: #2e4f9f;
+  --text-blue: #6488bd;
+  --button-blue: #779bc9;
+  --gold: #f1d695;
+  --white: #fff;
+  --page-width: 1040px;
+  --header-height: 64px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 16px);
+}
+
+body {
+  margin: 0;
+  padding-top: 0;
+  color: var(--navy);
+  background: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+/* Intestazione della pagina Info */
+.site-header {
+  position: relative;
+  z-index: 10;
+  min-height: var(--header-height);
+  padding: 10px max(5.5%, calc((100% - var(--page-width)) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  color: var(--blue);
+  background: var(--white);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand-logo {
+  display: none;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.brand-name {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.brand-tagline {
+  font-size: 6px;
+  letter-spacing: 1px;
+}
+
+.site-navigation {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 3vw, 34px);
+}
+
+.site-navigation a {
+  color: var(--blue);
+  font-size: 7px;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.site-navigation a:hover,
+.site-navigation a:focus-visible {
+  color: var(--text-blue);
+}
+
+.site-navigation a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* Home */
+.home-hero {
+  min-height: 307px;
+  padding: 4px 5.5% 25px;
+  color: var(--white);
+  background: linear-gradient(115deg, var(--navy), var(--navy-light));
+}
+
+/* Marchio testuale in alto a sinistra nella home */
+.home-brand {
+  display: inline-flex;
+  position: relative;
+  z-index: 1;
+  margin: 15px 0 0;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.home-brand .brand-name {
+  font-size: 14px;
+  letter-spacing: 1.8px;
+}
+
+.home-brand .brand-tagline {
+  font-size: 6px;
+  letter-spacing: 1px;
+}
+
+.sky-map {
+  position: relative;
+  width: min(100%, 950px);
+  height: 175px;
+  margin: 0 auto;
+}
+
+.sky-line {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.sky-line polyline {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.08);
+  stroke-width: 2;
+}
+
+.sky-stop {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  transform: translateX(-50%);
+  color: var(--white);
+  font-size: 7px;
+  line-height: 1.35;
+  letter-spacing: 0.5px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.sky-stop:hover .star {
+  transform: scale(1.15);
+}
+
+.star {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 7px 2px rgba(241, 214, 149, 0.4);
+  transition: transform 180ms ease;
+}
+
+/* Le stelle seguono i punti della polyline */
+.stop-info {
+  top: 56px;
+  left: 7%;
+}
+
+.stop-rassegna {
+  top: 95px;
+  left: 30%;
+}
+
+.stop-piu {
+  top: 32px;
+  left: 65%;
+}
+
+.stop-piu .star {
+  width: 25px;
+  height: 25px;
+  margin-bottom: 0;
+}
+
+.stop-galleria {
+  top: 95px;
+  left: 85%;
+}
+
+.hero-bottom {
+  width: min(100%, 880px);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.welcome {
+  position: relative;
+  max-width: 560px;
+  margin: 0;
+  padding-left: 10px;
+  color: #9bb7e3;
+  font-size: 9px;
+  font-style: italic;
+  line-height: 1.55;
+  letter-spacing: 0.5px;
+}
+
+.welcome p {
+  margin: 0;
+}
+
+.welcome strong {
+  color: var(--white);
+  font-style: normal;
+}
+
+.round-link {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow: 0 0 12px rgba(153, 196, 255, 0.65);
+}
+
+.round-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-intro {
+  width: min(100% - 48px, 424px);
+  margin: 0 auto;
+  padding: 40px 0 25px;
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  column-gap: 33px;
+  align-items: start;
+}
+
+.planetarium-photo {
+  width: 86px;
+  height: 58px;
+  object-fit: cover;
+}
+
+.intro-copy h2 {
+  margin: 2px 0 8px;
+  color: #153b7d;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.intro-copy p,
+.opening-note {
+  color: var(--text-blue);
+  font-size: 9px;
+  line-height: 1.65;
+  letter-spacing: 0.4px;
+}
+
+.intro-copy p {
+  max-width: 490px;
+  margin: 0;
+}
+
+.opening-note {
+  grid-column: 1 / -1;
+  margin: 26px 0 0;
+}
+
+.opening-note strong {
+  color: #153b7d;
+}
+
+.placeholder-section {
+  min-height: 100px;
+  padding: 20px max(24px, calc((100% - 850px) / 2));
+  border-top: 1px solid #e7ebf2;
+}
+
+.placeholder-section h2 {
+  color: var(--blue);
+  font-size: 18px;
+}
+
+.placeholder-section p {
+  color: var(--text-blue);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Info e prenotazioni */
+.info-page {
+  min-height: calc(100vh - var(--header-height));
+  padding: 8px max(5.5%, calc((100% - var(--page-width)) / 2)) 60px;
+  background: var(--white);
+}
+
+.info-page > h1 {
+  margin: 0 0 18px;
+  color: var(--blue);
+  font-size: clamp(20px, 4vw, 22px);
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.booking-note {
+  max-width: 500px;
+  margin: 0 0 44px;
+  padding-left: 17px;
+  color: var(--text-blue);
+  font-size: 9px;
+  font-style: italic;
+  line-height: 1.55;
+  letter-spacing: 0.3px;
+}
+
+.booking-note strong {
+  color: var(--blue);
+}
+
+.info-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 8vw, 90px);
+  padding: 0 16px;
+}
+
+.info-card h2 {
+  margin: 0 0 2px;
+  color: var(--blue);
+  font-size: 17px;
+  letter-spacing: 1.2px;
+}
+
+.info-card p {
+  margin: 10px 0;
+  color: #29477f;
+  font-size: 9px;
+  line-height: 1.55;
+  letter-spacing: 0.25px;
+}
+
+.info-card .small-print {
+  margin: 0 0 10px;
+  color: var(--text-blue);
+  font-size: 7px;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.pill-button {
+  min-width: 76px;
+  padding: 5px 13px;
+  border-radius: 20px;
+  color: var(--white);
+  background: var(--button-blue);
+  font-size: 9px;
+  letter-spacing: 0.4px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.pill-button:hover,
+.pill-button:focus-visible {
+  background: var(--blue);
+}
+
+.later-content {
+  margin-top: 34px;
+  color: var(--text-blue);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Accessibilità */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #e5ac37;
+  outline-offset: 4px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Menu compatto su schermi stretti */
+@media (max-width: 480px) {
+  :root {
+    --header-height: 66px;
+  }
+
+  .site-header {
+    padding-inline: 5%;
+  }
+
+  .menu-toggle {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(16, 29, 55, 0.3);
+    border-radius: 4px;
+    color: var(--blue);
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .menu-icon,
+  .menu-icon::before,
+  .menu-icon::after {
+    width: 19px;
+    height: 2px;
+    display: block;
+    background: currentColor;
+  }
+
+  .menu-icon {
+    position: relative;
+  }
+
+  .menu-icon::before,
+  .menu-icon::after {
+    position: absolute;
+    left: 0;
+    content: "";
+  }
+
+  .menu-icon::before {
+    top: -6px;
+  }
+
+  .menu-icon::after {
+    top: 6px;
+  }
+
+  .site-navigation {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 5% 14px;
+    background: var(--white);
+    box-shadow: 0 6px 12px rgba(16, 29, 55, 0.12);
+  }
+
+  .site-navigation.is-open {
+    display: flex;
+  }
+
+  .site-navigation a {
+    padding: 12px 0;
+    font-size: 10px;
+  }
+
+  .home-hero {
+    min-height: 350px;
+    padding-inline: 6%;
+  }
+
+  .sky-map {
+    height: 165px;
+  }
+
+  .sky-stop {
+    font-size: 5px;
+  }
+
+  .hero-bottom {
+    align-items: flex-end;
+    gap: 14px;
+  }
+
+  .welcome {
+    font-size: 8px;
+  }
+
+  .info-columns {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.school-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.school-page > h1 {
+  margin-bottom: 2px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: none;
+}
+
+.school-page > p {
+  max-width: 650px;
+  color: var(--text-blue);
+  font-size: 9px;
+  line-height: 1.55;
+}
+
+.school-page > .small-print {
+  margin-top: 0;
+}
+
+.school-page > h2 {
+  margin: 26px 0 8px;
+  color: var(--blue);
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.school-calendar {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  color: #222;
+  font-size: 8px;
+}
+
+.school-calendar th,
+.school-calendar td {
+  padding: 5px 12px;
+  border-bottom: 1px solid #e7ebf2;
+  text-align: left;
+}
+
+.school-calendar th {
+  font-size: 7px;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.school-calendar td {
+  font-weight: 600;
+}
+
+.school-booking {
+  max-width: 700px;
+  margin: 18px auto 0;
+  text-align: right;
+}
+
+
+
+.observatory-contact {
+  margin-top: 24px;
+  color: var(--text-blue);
+  font-size: 9px;
+}
+
+.observatory-contact h2 {
+  margin-bottom: 4px;
+  color: var(--blue);
+  font-size: 16px;
+}
+
+.observatory-contact a {
+  color: var(--text-blue);
+}

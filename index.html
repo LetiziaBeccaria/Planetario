@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Scopri il Planetario di Cuneo e le attività dedicate al cielo stellato."
+  >
+  <title>Planetario — Accendiamo le stelle</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="home-page">
+  <main>
+    <section class="home-hero" aria-labelledby="home-title">
+      <a
+        class="home-brand"
+        href="index.html"
+        aria-label="Planetario — Accendiamo le stelle"
+      >
+        <span class="brand-text">
+          <span class="brand-name">PLANETARIO</span>
+          <span class="brand-tagline">ACCENDIAMO LE STELLE</span>
+        </span>
+      </a>
+
+      <h1 class="visually-hidden" id="home-title">
+        Planetario — Accendiamo le stelle
+      </h1>
+
+      <nav class="sky-map" aria-label="Esplora le sezioni del sito">
+        <svg
+          class="sky-line"
+          viewBox="0 0 1000 180"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <polyline points="70,65 300,105 650,46 850,105"></polyline>
+        </svg>
+
+        <a class="sky-stop stop-info" href="info.html">
+          <span class="star" aria-hidden="true"></span>
+          <span>INFO E<br>PRENOTAZIONI</span>
+        </a>
+
+        <a class="sky-stop stop-rassegna" href="#rassegna">
+          <span class="star" aria-hidden="true"></span>
+          <span>RASSEGNA<br>STAMPA</span>
+        </a>
+
+        <a class="sky-stop stop-piu" href="#di-piu">
+          <span class="star" aria-hidden="true"></span>
+          <span>DI PIÙ</span>
+        </a>
+
+        <a class="sky-stop stop-galleria" href="#galleria">
+          <span class="star" aria-hidden="true"></span>
+          <span>GALLERIA</span>
+        </a>
+      </nav>
+
+      <div class="hero-bottom">
+        <blockquote class="welcome">
+          <p>
+            Ciao e benvenuti sul nostro sito!<br>
+            Ci presentiamo: siamo studenti del
+            <strong>Liceo Scientifico “G. Peano”</strong> di Cuneo e stiamo
+            collaborando con il progetto <strong>Esperimenta</strong>,
+            finanziato dalla Regione Piemonte per diffondere la conoscenza
+            del cielo stellato attraverso l’esperienza del Planetario.
+          </p>
+        </blockquote>
+
+        <a
+          class="round-link"
+          href="info.html"
+          aria-label="Vai a Info e prenotazioni"
+        >
+          <img src="logoPlanetario.png" alt="">
+        </a>
+      </div>
+    </section>
+
+    <section class="home-intro" aria-labelledby="intro-title">
+      <img
+        class="planetarium-photo"
+        src="planetario.png"
+        alt="Interno del Planetario con il proiettore sotto la cupola"
+      >
+
+      <div class="intro-copy">
+        <h2 id="intro-title">Che cos’è un planetario?</h2>
+        <p>
+          Il planetario è uno strumento che permette di proiettare su una
+          cupola la volta celeste, osservabile da diverse località e in
+          momenti diversi.
+        </p>
+      </div>
+
+      <p class="opening-note">
+        L’inaugurazione del Planetario è avvenuta
+        <strong>Martedì 5 Giugno 2018.</strong>
+      </p>
+    </section>
+
+    <section
+      class="placeholder-section"
+      id="rassegna"
+      aria-labelledby="rassegna-title"
+    >
+      <h2 id="rassegna-title">Rassegna stampa</h2>
+      <p>Questa sezione verrà completata in seguito.</p>
+    </section>
+
+    <section
+      class="placeholder-section"
+      id="di-piu"
+      aria-labelledby="piu-title"
+    >
+      <h2 id="piu-title">Di più</h2>
+      <p>Questa sezione verrà completata in seguito.</p>
+    </section>
+
+    <section
+      class="placeholder-section"
+      id="galleria"
+      aria-labelledby="galleria-title"
+    >
+      <h2 id="galleria-title">Galleria</h2>
+      <p>Questa sezione verrà completata in seguito.</p>
+    </section>
+  </main>
+</body>
+</html>
